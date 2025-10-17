@@ -1,0 +1,12 @@
+*.o
+*.a
+*.out
+*.exe
+*.so
+*.dll
+*.log
+*.tmp
+*.swp
+*.txt
+.nfs*
+lab3_b
